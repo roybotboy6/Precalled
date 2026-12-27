@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Cette demande permet d'initier une vérification d'identité. Ne partagez aucun mot de passe, code 2FA ou document privé.
+        Cette demande est ouverte aux présidents, chefs d'État, chefs de gouvernement et membres de leurs équipes autorisés, quel que soit leur pays. Elle est publique sur GitHub et sert uniquement à initier une vérification manuelle. N'indiquez que des coordonnées institutionnelles déjà publiques. Ne partagez aucun mot de passe, code 2FA, document privé ni donnée personnelle.
   - type: input
     id: country
     attributes:
