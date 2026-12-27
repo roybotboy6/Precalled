@@ -1,0 +1,62 @@
+name: Demande de vérification officielle
+description: Demander l'accréditation d'un président, Premier ministre ou responsable gouvernemental
+title: "[Vérification officielle] "
+labels:
+  - leader-verification
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Cette demande permet d'initier une vérification d'identité. Ne partagez aucun mot de passe, code 2FA ou document privé.
+  - type: input
+    id: country
+    attributes:
+      label: Pays
+      placeholder: Gabon
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Fonction officielle
+      placeholder: Président de la République
+    validations:
+      required: true
+  - type: input
+    id: official_name
+    attributes:
+      label: Nom officiel
+    validations:
+      required: true
+  - type: input
+    id: official_profile
+    attributes:
+      label: Compte officiel ou site institutionnel
+      description: URL publique déjà liée à l'institution ou à son service de communication.
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: institutional_contact
+    attributes:
+      label: Adresse institutionnelle ou compte public de contact
+      description: Cette information est publique. Ne fournissez pas d'adresse personnelle.
+    validations:
+      required: true
+  - type: textarea
+    id: justification
+    attributes:
+      label: Moyens de vérification proposés
+      description: Expliquez comment confirmer le lien entre la personne, l'institution et le demandeur.
+      placeholder: Publication officielle, adresse institutionnelle, validation croisée...
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: Je suis autorisé à effectuer cette demande pour l'institution concernée.
+          required: true
+        - label: Je comprends qu'aucun badge officiel ne sera attribué avant vérification.
+          required: true
