@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101b19">
+    <meta name="description" content="Precalled donne aux citoyens du monde un espace public pour poser leurs questions aux dirigeants.">
+    <title>Precalled — La voix citoyenne, jusqu'aux dirigeants</title>
+    <link rel="icon" type="image/png" href="assets/precalled.png">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-fr="Aller au contenu" data-en="Skip to content">Aller au contenu</a>
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Precalled, accueil">
+        <img class="brand-logo" src="assets/precalled.png" alt="">
+        <span>precalled<span class="brand-period">.</span></span>
+      </a>
+      <nav class="topnav" aria-label="Navigation principale">
+        <a href="#how" data-fr="Comment ça marche" data-en="How it works">Comment ça marche</a>
+        <a href="#questions" data-fr="Questions citoyennes" data-en="Citizens' questions">Questions citoyennes</a>
+      </nav>
+      <div class="top-actions">
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language">EN</button>
+        <a class="button button-small button-light" href="#ask" data-fr="Poser une question" data-en="Ask a question">Poser une question</a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="live-dot"></span><span data-fr="UN ESPACE CIVIQUE MONDIAL" data-en="A GLOBAL CIVIC SPACE">UN ESPACE CIVIQUE MONDIAL</span></p>
+          <h1 data-fr="Le dialogue ne devrait pas avoir de frontières." data-en="Dialogue should have no borders.">Le dialogue ne devrait pas avoir de frontières.</h1>
+          <p class="hero-lede" data-fr="Precalled rapproche les citoyens et les dirigeants. Posez une question importante pour vous. Les réponses officielles seront publiées ici, clairement identifiées." data-en="Precalled brings citizens and leaders closer. Ask a question that matters to you. Official responses will be published here and clearly identified.">Precalled rapproche les citoyens et les dirigeants. Posez une question importante pour vous. Les réponses officielles seront publiées ici, clairement identifiées.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="#ask"><span data-fr="Faire entendre ma voix" data-en="Make my voice heard">Faire entendre ma voix</span><span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#how"><span data-fr="Découvrir le projet" data-en="Discover the project">Découvrir le projet</span><span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note"><span class="note-icon" aria-hidden="true">i</span><span data-fr="Les dirigeants doivent vérifier leur identité avant de pouvoir répondre." data-en="Leaders must verify their identity before they can reply.">Les dirigeants doivent vérifier leur identité avant de pouvoir répondre.</span></div>
+        </div>
+        <div class="hero-art" aria-label="Illustration d'un dialogue citoyen mondial">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="globe"><span class="globe-line globe-line-one"></span><span class="globe-line globe-line-two"></span><span class="globe-line globe-line-three"></span><span class="globe-dot dot-one"></span><span class="globe-dot dot-two"></span><span class="globe-dot dot-three"></span><span class="globe-dot dot-four"></span></div>
+          <div class="speech speech-one"><span class="speech-icon">✳</span><span data-fr="Une question." data-en="One question.">Une question.</span></div>
+          <div class="speech speech-two"><span class="speech-icon">↗</span><span data-fr="Un monde à écouter." data-en="A world to hear.">Un monde à écouter.</span></div>
+          <span class="art-caption" data-fr="LE DIALOGUE COMMENCE ICI" data-en="DIALOGUE STARTS HERE">LE DIALOGUE COMMENCE ICI</span>
+        </div>
+        <div class="hero-bottom"><span data-fr="01 / ÉCOUTER" data-en="01 / LISTEN">01 / ÉCOUTER</span><span class="hero-bottom-line"></span><span data-fr="UNE PLACE POUR CHAQUE VOIX" data-en="A PLACE FOR EVERY VOICE">UNE PLACE POUR CHAQUE VOIX</span></div>
+      </section>
+
+      <section class="status-strip" aria-label="Statut du service">
+        <div class="status-icon" aria-hidden="true">◎</div>
+        <p><strong data-fr="Le projet démarre." data-en="We're just getting started.">Le projet démarre.</strong> <span data-fr="Aucun dirigeant n'a encore été vérifié ou n'a répondu sur Precalled. Les réponses officielles ne seront affichées qu'après vérification." data-en="No leader has been verified or replied on Precalled yet. Official responses will only appear after verification.">Aucun dirigeant n'a encore été vérifié ou n'a répondu sur Precalled. Les réponses officielles ne seront affichées qu'après vérification.</span></p>
+        <a href="#how" data-fr="Notre engagement →" data-en="Our commitment →">Notre engagement →</a>
+      </section>
+
+      <section class="questions section-wrap" id="questions">
+        <div class="section-heading">
+          <div><p class="eyebrow eyebrow-dark" data-fr="CE QUI COMPTE POUR VOUS" data-en="WHAT MATTERS TO YOU">CE QUI COMPTE POUR VOUS</p><h2 data-fr="Les grandes questions|nous concernent tous." data-en="The big questions|belong to all of us.">Les grandes questions<br>nous concernent tous.</h2></div>
+          <p class="section-intro" data-fr="Une question peut venir de partout. Choisissez un sujet ou adressez-vous à un dirigeant de votre pays." data-en="A question can come from anywhere. Choose a topic or address a leader in your country.">Une question peut venir de partout. Choisissez un sujet ou adressez-vous à un dirigeant de votre pays.</p>
+        </div>
+        <div class="topic-grid">
+          <a class="topic-card topic-climate" href="#ask" data-topic="climate">
+            <span class="topic-number">01</span><span class="topic-symbol" aria-hidden="true">↗</span>
+            <span class="topic-name" data-fr="Climat &|avenir partagé" data-en="Climate &|our shared future">Climat &<br>avenir partagé</span>
+            <span class="topic-bottom"><span data-fr="POSER UNE QUESTION" data-en="ASK A QUESTION">POSER UNE QUESTION</span><span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="topic-card topic-opportunity" href="#ask" data-topic="education">
+            <span class="topic-number">02</span><span class="topic-symbol" aria-hidden="true">✳</span>
+            <span class="topic-name" data-fr="Éducation &|opportunités" data-en="Education &|opportunity">Éducation &<br>opportunités</span>
+            <span class="topic-bottom"><span data-fr="POSER UNE QUESTION" data-en="ASK A QUESTION">POSER UNE QUESTION</span><span aria-hidden="true">↗</span></span>
+          </a>
+          <a class="topic-card topic-peace" href="#ask" data-topic="peace">
+            <span class="topic-number">03</span><span class="topic-symbol" aria-hidden="true">◎</span>
+            <span class="topic-name" data-fr="Paix &|coopération" data-en="Peace &|cooperation">Paix &<br>coopération</span>
+            <span class="topic-bottom"><span data-fr="POSER UNE QUESTION" data-en="ASK A QUESTION">POSER UNE QUESTION</span><span aria-hidden="true">↗</span></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="how-section" id="how">
+        <div class="how-inner">
+          <div class="how-heading"><p class="eyebrow" data-fr="UNE CONVERSATION PLUS OUVERTE" data-en="A MORE OPEN CONVERSATION">UNE CONVERSATION PLUS OUVERTE</p><h2 data-fr="Une voix. Un espace.|Un dialogue possible." data-en="One voice. One space.|A conversation made possible.">Une voix. Un espace.<br>Un dialogue possible.</h2><p data-fr="Un espace public, respectueux et transparent pour les questions qui méritent des réponses." data-en="A public, respectful, and transparent space for questions that deserve answers.">Un espace public, respectueux et transparent pour les questions qui méritent des réponses.</p></div>
+          <div class="steps">
+            <article class="step"><span class="step-no">01</span><div><h3 data-fr="Vous posez la question" data-en="You ask the question">Vous posez la question</h3><p data-fr="Partagez ce qui compte pour vous, dans vos mots. Ajoutez votre pays pour situer votre point de vue." data-en="Share what matters to you, in your own words. Add your country to give your perspective context.">Partagez ce qui compte pour vous, dans vos mots. Ajoutez votre pays pour situer votre point de vue.</p></div><span class="step-arrow" aria-hidden="true">↗</span></article>
+            <article class="step"><span class="step-no">02</span><div><h3 data-fr="La communauté enrichit le débat" data-en="The community adds to the discussion">La communauté enrichit le débat</h3><p data-fr="Les questions sont publiques. Chacun peut apporter un éclairage dans le respect des autres." data-en="Questions are public. Everyone can add perspective while treating others with respect.">Les questions sont publiques. Chacun peut apporter un éclairage dans le respect des autres.</p></div><span class="step-arrow" aria-hidden="true">↗</span></article>
+            <article class="step"><span class="step-no">03</span><div><h3 data-fr="Les réponses officielles sont vérifiées" data-en="Official replies are verified">Les réponses officielles sont vérifiées</h3><p data-fr="Seuls les comptes dont l'identité est confirmée pourront répondre au nom d'un dirigeant." data-en="Only accounts with confirmed identities can reply on behalf of a leader.">Seuls les comptes dont l'identité est confirmée pourront répondre au nom d'un dirigeant.</p></div><span class="step-arrow" aria-hidden="true">↗</span></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="ask-section" id="ask">
+        <div class="ask-copy"><p class="eyebrow eyebrow-dark" data-fr="VOTRE TOUR" data-en="YOUR TURN">VOTRE TOUR</p><h2 data-fr="Qu'aimeriez-vous|demander au monde ?" data-en="What would you|ask the world?">Qu'aimeriez-vous<br>demander au monde ?</h2><p data-fr="Votre question sera publiée dans l'espace public Precalled. N'incluez pas d'informations personnelles sensibles." data-en="Your question will be published in the public Precalled space. Don't include sensitive personal information.">Votre question sera publiée dans l'espace public Precalled. N'incluez pas d'informations personnelles sensibles.</p><div class="privacy-note"><span aria-hidden="true">◇</span><span data-fr="Publication publique · Identifiant GitHub requis pour envoyer · Respect et civilité obligatoires" data-en="Public post · GitHub account required to submit · Be respectful">Publication publique · Identifiant GitHub requis pour envoyer · Respect et civilité obligatoires</span></div></div>
+        <form class="question-form" id="question-form">
+          <label for="country" data-fr="Votre pays (facultatif)" data-en="Your country (optional)">Votre pays (facultatif)</label>
+          <input id="country" name="country" type="text" maxlength="80" autocomplete="country-name" placeholder="Ex. : Sénégal" data-placeholder-fr="Ex. : Sénégal" data-placeholder-en="e.g. Senegal">
+          <label for="topic" data-fr="Sujet" data-en="Topic">Sujet</label>
+          <select id="topic" name="topic" required>
+            <option value="" data-fr="Choisir un sujet" data-en="Choose a topic">Choisir un sujet</option>
+            <option value="climate" data-fr="Climat et avenir de la planète" data-en="Climate and our shared future">Climat et avenir de la planète</option>
+            <option value="education" data-fr="Éducation et opportunités" data-en="Education and opportunity">Éducation et opportunités</option>
+            <option value="peace" data-fr="Paix et coopération" data-en="Peace and cooperation">Paix et coopération</option>
+            <option value="other" data-fr="Autre sujet" data-en="Other topic">Autre sujet</option>
+          </select>
+          <label for="question" data-fr="Votre question" data-en="Your question">Votre question</label>
+          <textarea id="question" name="question" rows="4" minlength="10" maxlength="1500" required placeholder="Quelle question aimeriez-vous voir posée ?" data-placeholder-fr="Quelle question aimeriez-vous voir posée ?" data-placeholder-en="What question would you like to ask?"></textarea>
+          <p class="form-hint" data-fr="10 à 1 500 caractères. Votre texte sera public." data-en="10–1,500 characters. Your text will be public.">10 à 1 500 caractères. Votre texte sera public.</p>
+          <button class="button button-dark" type="submit"><span data-fr="Continuer vers la publication" data-en="Continue to publish">Continuer vers la publication</span><span aria-hidden="true">↗</span></button>
+          <p class="form-footnote" data-fr="Les questions sont soumises à la modération de la communauté GitHub." data-en="Questions are subject to GitHub community moderation.">Les questions sont soumises à la modération de la communauté GitHub.</p>
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+        </form>
+      </section>
+
+      <section class="final-note" aria-label="Transparence"><span class="final-mark" aria-hidden="true">✳</span><p data-fr="Precalled est un projet indépendant. Il n'est affilié à aucun gouvernement et ne garantit pas de réponse d'un dirigeant." data-en="Precalled is an independent project. It is not affiliated with any government and cannot guarantee a reply from a leader.">Precalled est un projet indépendant. Il n'est affilié à aucun gouvernement et ne garantit pas de réponse d'un dirigeant.</p><a href="https://github.com/roybotboy6/Precalled" target="_blank" rel="noreferrer" data-fr="À propos du projet ↗" data-en="About the project ↗">À propos du projet ↗</a></section>
+    </main>
+
+    <footer class="footer"><a class="brand footer-brand" href="#"><img class="brand-logo" src="assets/precalled.png" alt=""><span>precalled<span class="brand-period">.</span></span></a><span data-fr="La conversation commence par une question." data-en="Every conversation starts with a question.">La conversation commence par une question.</span><span>© <span id="year"></span> Precalled</span></footer>
+  </body>
+</html>
